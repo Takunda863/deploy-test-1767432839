@@ -1,0 +1,7 @@
+{
+  "name": "deploy-test-1767432839",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "echo 'Test server'"
+  }
+}
